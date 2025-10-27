@@ -12,6 +12,8 @@ import { CssBaseline } from '@mui/material';
 import { store } from './store';
 // Main pages of the application
 import { SearchPage, AnimeDetailsPage } from './pages';
+// ScrollToTop component for navigation convenience
+import { ScrollToTop } from './components';
 
 /**
  * Material-UI custom theme configuration
@@ -101,6 +103,8 @@ function App() {
             {/* Catch-all route - Redirects any unknown URLs back to home */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
+          {/* ScrollToTop button - Available on all pages */}
+          <ScrollToTop />
         </Router>
       </ThemeProvider>
     </Provider>

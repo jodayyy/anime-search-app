@@ -123,7 +123,3 @@ This project includes several enhanced features:
 
 - **API timeouts and connection issues handler including specific error messages for 404 (not found) and other HTTP errors.**
 - **Automatic cancellation of outdated search requests and proper cleanup of pending requests on new searches.**
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
