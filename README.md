@@ -123,3 +123,8 @@ This project includes several enhanced features:
 
 - **API timeouts and connection issues handler including specific error messages for 404 (not found) and other HTTP errors.**
 - **Automatic cancellation of outdated search requests and proper cleanup of pending requests on new searches.**
+
+## 🌐 Live Demo
+
+Check out the live version of the Anime Search App here:
+[Anime Search App](https://joday-anime-search-app.netlify.app/)
