@@ -2,6 +2,9 @@
 
 A modern React TypeScript application for searching and exploring anime series and movies using the Jikan API (MyAnimeList unofficial API). Built with Material-UI, Redux Toolkit, and React Router for a seamless user experience.
 
+Check out the live version of the Anime Search App here:
+[Anime Search App](https://joday-anime-search-app.netlify.app/)
+
 ## 🌟 Features
 
 ### Core Functionality
@@ -39,26 +42,32 @@ A modern React TypeScript application for searching and exploring anime series a
 
 ```
 src/
-├── components/           # Reusable UI components
-│   ├── AnimeCard.tsx    # Individual anime display card
-│   ├── SearchBar.tsx    # Search input with debouncing
-│   ├── Pagination.tsx   # Navigation through results
-│   ├── LoadingSpinner.tsx # Loading state indicator
-│   └── SkeletonLoader.tsx # Placeholder loading components
-├── pages/               # Main application pages
-│   ├── SearchPage.tsx   # Home page with search functionality
-│   └── AnimeDetailsPage.tsx # Detailed anime information
-├── services/            # External API integration
-│   └── animeAPI.ts     # Jikan API service layer
-├── store/              # Redux state management
-│   ├── index.ts        # Store configuration
-│   ├── animeSearchSlice.ts # Search state management
-│   └── animeDetailsSlice.ts # Details state management
-├── types/              # TypeScript type definitions
-│   └── anime.ts        # API response and component types
-├── utils/              # Utility functions
-│   └── helpers.ts      # Formatting and helper functions
-└── App.tsx             # Main application component
+├── components/              # Reusable UI components
+│   ├── AnimeCard.tsx        # Individual anime display card
+│   ├── SearchBar.tsx        # Search input with debouncing
+│   ├── Pagination.tsx       # Navigation through results
+│   ├── ScrollToTop.tsx      # Scroll to top
+│   ├── LoadingSpinner.tsx   # Loading state indicator
+│   ├── SkeletonLoader.tsx   # Placeholder loading components
+│   └── index.ts             # Components configuration
+├── pages/                   # Main application pages
+│   ├── SearchPage.tsx       # Home page with search functionality
+│   ├── AnimeDetailsPage.tsx # Detailed anime information
+│   └── index.ts             # Pages configuration
+├── services/                # External API integration
+│   ├── animeAPI.ts          # Jikan API service layer
+│   └── index.ts             # Services configuration
+├── store/                   # Redux state management
+│   ├── animeSearchSlice.ts  # Search state management
+│   ├── animeDetailsSlice.ts # Details state management
+│   └── index.ts             # Store configuration
+├── types/                   # TypeScript type definitions
+│   ├── anime.ts             # API response and component types
+│   └── index.ts             # Types configuration
+├── utils/                   # Utility functions
+│   ├── helpers.ts           # Formatting and helper functions
+│   └── index.ts             # Utils configuration
+└── App.tsx                  # Main application component
 ```
 
 ## 🛠️ Installation & Setup
